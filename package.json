@@ -1,10 +1,6 @@
+{
     "scripts": {
-        "build": "vite build",
-        "dev": "vite"
-    },
-
-# Deviens
-"scripts": {
     "build": "vite build",
-    "dev": "vite --host"
-},
+        "dev": "vite --host"
+    }
+}
